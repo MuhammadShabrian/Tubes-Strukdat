@@ -151,8 +151,6 @@ void statsTraversal(BSTNode* node, int& lost, int& found, int& available, int& c
     statsTraversal(node->right, lost, found, available, claimed);
 }
 
-// ================= FUNGSI DELETE ================= //
-
 // fungsi untuk mencari node dengan nilai terkecil di subtree
 BSTNode* findMinNode(BSTNode* node) {
     while (node && node->left != nullptr) {
@@ -223,7 +221,6 @@ void deleteItem() {
     }
 }
 
-// ================= FILE OPERATIONS ================= //
 
 // fungsi untuk memuat data dari file ke BST
 void loadData() {
@@ -267,7 +264,6 @@ void saveData() {
     file.close();
 }
 
-// ================= CORE FUNCTIONS ================= //
 
 // fungsi untuk melaporkan barang hilang atau ditemukan
 void reportItem(bool isLost) {
@@ -361,8 +357,6 @@ void searchItem() {
     cout << "\nHasil Pencarian:\n";
     searchTraversal(root, keyword);
 }
-
-// ================= ADMIN FUNCTIONS ================= //
 
 // fungsi untuk menu admin dengan password
 void adminMenu() {

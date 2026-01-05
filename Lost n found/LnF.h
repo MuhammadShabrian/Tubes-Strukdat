@@ -27,8 +27,7 @@ struct BSTNode {
     
     BSTNode(Item item);
 };
-
-// HANYA DEKLARASI (tidak definisi) - pakai extern
+// untuk variabel global bisa dipakai di banyak file
 extern BSTNode* root;
 extern int nextId;
 

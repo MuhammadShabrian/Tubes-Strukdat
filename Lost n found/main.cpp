@@ -1,6 +1,5 @@
 #include "LnF.h"
 
-// fungsi utama program
 int main() {
     loadData();
     
