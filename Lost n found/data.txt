@@ -1,0 +1,38 @@
+1|Dompet|lost|Mall Grand Indonesia|12-10|available|08123456789
+2|Kunci Motor|found|Parkiran ITC Depok|13-10|available|08567890123
+3|HP Samsung|lost|KRL Bogor-Jakarta|14-10|available|08134567890
+4|Tas Ransel|found|Perpustakaan UI|15-10|claimed|08245678901
+5|Kacamata|lost|Kafe Starbucks|16-10|available|08356789012
+6|Jaket Hoodie|found|GOR Bulungan|17-10|available|08467890123
+7|Buku Algorithms|lost|Ruang Baca FTUI|18-10|available|08578901234
+8|Powerbank|found|Halte Busway|19-10|available|08689012345
+9|AirPods|lost|Taxi Online|20-10|available|08790123456
+10|Sepatu Nike|found|Lapangan Futsal|21-10|available|08801234567
+11|Jam Tangan|lost|Kolam Renang|22-10|available|08912345678
+12|Kartu Kredit|found|ATM BCA|23-10|claimed|08198765432
+13|Laptop Asus|lost|Co-working Space|24-10|available|08287654321
+14|Payung|found|Halte Transjakarta|25-10|available|08376543210
+15|Kartu Pelajar|lost|Kantin Kampus|26-10|available|08465432109
+16|Mouse Wireless|found|Lab Komputer|27-10|available|08554321098
+17|Charger iPhone|lost|Ruang Tunggu|28-10|available|08643210987
+18|Topi Baseball|found|Stadion GBK|29-10|available|08732109876
+19|Pulpen Parker|lost|Kelas R201|30-10|available|08821098765
+20|Kabel HDMI|found|Ruang Meeting|31-10|available|08910987654
+21|Koper Kecil|lost|Bandara CGK|01-11|available|08109876543
+22|Kipas Angin|found|Kos-kosan|02-11|available|08298765432
+23|Kartu Identitas|lost|Kantor Pos|03-11|available|08387654321
+24|Baterai AA|found|Minimarket|04-11|available|08476543210
+25|Kunci Rumah|lost|Parkiran Apartemen|05-11|available|08565432109
+26|Headset Bluetooth|found|Gym|06-11|available|08654321098
+27|Notebook|lost|Kafe|07-11|available|08743210987
+28|Stiker Laptop|found|Warnet|08-11|available|08832109876
+29|Gelang|lost|Pantai Ancol|09-11|available|08921098765
+30|Kamera GoPro|found|Taman Menteng|10-11|available|08110987654
+31|Kaos|lost|Laundry|11-11|available|08209876543
+32|Harddisk Eksternal|found|Coworking Space|12-11|available|08398765432
+33|Kartu Nama|lost|Konferensi|13-11|available|08487654321
+34|Remote AC|found|Lobi Hotel|14-11|available|08576543210
+35|Gitar Kecil|lost|Studio Musik|15-11|available|08665432109
+36|Dompet|found|Halte Bus|16-11|claimed|08754321098
+37|Kunci Motor|lost|Parkiran Mall|17-11|claimed|08843210987
+38|HP Samsung|found|Taksi|18-11|claimed|08932109876
